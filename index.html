@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hearth & Bean Coffee Shop</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">Hearth & Bean ☕</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2>Freshly Brewed Happiness</h2>
+        <p>Your cozy corner to sip, relax, and enjoy.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+</section>
+
+
+<!-- Menu Section -->
+<section id="menu" class="section container">
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="menu-grid">
+        <div class="menu-card">
+            <h3>Espresso</h3>
+            <p>Rich & bold classic shot.</p>
+            <span>₹120</span>
+        </div>
+
+        <div class="menu-card">
+            <h3>Cappuccino</h3>
+            <p>Perfect foam and balanced taste.</p>
+            <span>₹180</span>
+        </div>
+
+        <div class="menu-card">
+            <h3>Mocha</h3>
+            <p>Chocolate + coffee love.</p>
+            <span>₹200</span>
+        </div>
+
+        <div class="menu-card">
+            <h3>Cold Brew</h3>
+            <p>Slow-brewed smooth delight.</p>
+            <span>₹220</span>
+        </div>
+    </div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="section about-section">
+    <div class="container about-grid">
+        <div>
+            <h2>About Us</h2>
+            <p>We are a cozy coffee shop that serves freshly roasted coffee,
+            homemade pastries, and warm vibes. Whether you’re studying,
+            working, or chilling — Hearth & Bean is your space.</p>
+
+            <ul>
+                <li>Freshly brewed coffee</li>
+                <li>Seasonal specials</li>
+                <li>Vegan-friendly options</li>
+            </ul>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1509475826633-fed577a2c71b?auto=format&fit=crop&w=800&q=60" alt="Cafe interior">
+        </div>
+    </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+        <div>
+            <h2>Contact Us</h2>
+            <p>Call: <strong>+91 98765 43210</strong></p>
+            <p>Email: hearthandbean@cafe.com</p>
+            <p>Location: Brewtown, Near Central Park</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <label>
+                Name
+                <input id="name" type="text" required />
+            </label>
+
+            <label>
+                Email
+                <input id="email" type="email" required />
+            </label>
+
+            <label>
+                Message
+                <textarea id="message" rows="4"></textarea>
+            </label>
+
+            <button type="button" id="sendBtn" class="btn primary">Send</button>
+        </form>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <p>© <span id="year"></span> Hearth & Bean Coffee Shop</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
